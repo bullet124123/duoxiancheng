@@ -47,6 +47,7 @@ D:/a/duoxiancheng/client/mainwindow.h
  mdp:D:/a/6.8.3/mingw_64/include/QtCore/qglobalstatic.h
  mdp:D:/a/6.8.3/mingw_64/include/QtCore/qhash.h
  mdp:D:/a/6.8.3/mingw_64/include/QtCore/qhashfunctions.h
+ mdp:D:/a/6.8.3/mingw_64/include/QtCore/qiodevice.h
  mdp:D:/a/6.8.3/mingw_64/include/QtCore/qiodevicebase.h
  mdp:D:/a/6.8.3/mingw_64/include/QtCore/qiterable.h
  mdp:D:/a/6.8.3/mingw_64/include/QtCore/qiterator.h
@@ -147,6 +148,13 @@ D:/a/duoxiancheng/client/mainwindow.h
  mdp:D:/a/6.8.3/mingw_64/include/QtGui/qtransform.h
  mdp:D:/a/6.8.3/mingw_64/include/QtGui/qwindowdefs.h
  mdp:D:/a/6.8.3/mingw_64/include/QtGui/qwindowdefs_win.h
+ mdp:D:/a/6.8.3/mingw_64/include/QtNetwork/QTcpSocket
+ mdp:D:/a/6.8.3/mingw_64/include/QtNetwork/qabstractsocket.h
+ mdp:D:/a/6.8.3/mingw_64/include/QtNetwork/qhostaddress.h
+ mdp:D:/a/6.8.3/mingw_64/include/QtNetwork/qtcpsocket.h
+ mdp:D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetwork-config.h
+ mdp:D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkexports.h
+ mdp:D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkglobal.h
  mdp:D:/a/6.8.3/mingw_64/include/QtWidgets/QMainWindow
  mdp:D:/a/6.8.3/mingw_64/include/QtWidgets/qmainwindow.h
  mdp:D:/a/6.8.3/mingw_64/include/QtWidgets/qsizepolicy.h
@@ -364,5 +372,5 @@ D:/a/duoxiancheng/client/mainwindow.h
  mdp:D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/client/client_autogen/moc_predefs.h
  mdp:D:/a/duoxiancheng/client/mainwindow.h
 D:/a/duoxiancheng/client/mainwindow.cpp
- uic:./ui_mainwindow.h
+ uic:ui_mainwindow.h
 D:/a/duoxiancheng/client/main.cpp

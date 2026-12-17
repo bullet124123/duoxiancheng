@@ -372,6 +372,14 @@ client/CMakeFiles/client.dir/main.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtGui/qcursor.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qbitmap.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qtabwidget.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/QTcpSocket \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtcpsocket.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkglobal.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetwork-config.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkexports.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qabstractsocket.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qiodevice.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qhostaddress.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QApplication \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qapplication.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qcoreapplication.h \

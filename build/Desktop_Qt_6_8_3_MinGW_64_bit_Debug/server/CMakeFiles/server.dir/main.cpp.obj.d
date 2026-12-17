@@ -372,12 +372,34 @@ server/CMakeFiles/server.dir/main.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtGui/qcursor.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qbitmap.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qtabwidget.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/QTcpServer \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtcpserver.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkglobal.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetwork-config.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkexports.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qabstractsocket.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qiodevice.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qhostaddress.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/QList \
+ D:/a/6.8.3/mingw_64/include/QtCore/qlist.h \
+ D:\a\duoxiancheng\server\clientthread.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/QThread \
+ D:/a/6.8.3/mingw_64/include/QtCore/qthread.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qdeadlinetimer.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qelapsedtimer.h \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/future \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/mutex \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_mutex.h \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unique_lock.h \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/condition_variable \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_futex.h \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_thread.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/QTcpSocket \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtcpsocket.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QApplication \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qapplication.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qcoreapplication.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qcoreevent.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qdeadlinetimer.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qelapsedtimer.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qeventloop.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qnativeinterface.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qcoreapplication_platform.h \

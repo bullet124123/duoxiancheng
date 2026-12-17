@@ -1,5 +1,7 @@
 D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autogen/EWIEGA46WW/moc_mainwindow.cpp: D:/a/duoxiancheng/server/mainwindow.h \
   D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autogen/moc_predefs.h \
+  D:/a/6.8.3/mingw_64/include/QtCore/QList \
+  D:/a/6.8.3/mingw_64/include/QtCore/QThread \
   D:/a/6.8.3/mingw_64/include/QtCore/q20functional.h \
   D:/a/6.8.3/mingw_64/include/QtCore/q20iterator.h \
   D:/a/6.8.3/mingw_64/include/QtCore/q20memory.h \
@@ -33,7 +35,9 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/6.8.3/mingw_64/include/QtCore/qcontiguouscache.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qdarwinhelpers.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qdatastream.h \
+  D:/a/6.8.3/mingw_64/include/QtCore/qdeadlinetimer.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qdebug.h \
+  D:/a/6.8.3/mingw_64/include/QtCore/qelapsedtimer.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qendian.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qexceptionhandling.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qflags.h \
@@ -46,6 +50,7 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/6.8.3/mingw_64/include/QtCore/qglobalstatic.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qhash.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qhashfunctions.h \
+  D:/a/6.8.3/mingw_64/include/QtCore/qiodevice.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qiodevicebase.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qiterable.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qiterator.h \
@@ -105,6 +110,7 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/6.8.3/mingw_64/include/QtCore/qtdeprecationmarkers.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qtenvironmentvariables.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qtextstream.h \
+  D:/a/6.8.3/mingw_64/include/QtCore/qthread.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qtmetamacros.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qtnoop.h \
   D:/a/6.8.3/mingw_64/include/QtCore/qtpreprocessorsupport.h \
@@ -146,6 +152,15 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/6.8.3/mingw_64/include/QtGui/qtransform.h \
   D:/a/6.8.3/mingw_64/include/QtGui/qwindowdefs.h \
   D:/a/6.8.3/mingw_64/include/QtGui/qwindowdefs_win.h \
+  D:/a/6.8.3/mingw_64/include/QtNetwork/QTcpServer \
+  D:/a/6.8.3/mingw_64/include/QtNetwork/QTcpSocket \
+  D:/a/6.8.3/mingw_64/include/QtNetwork/qabstractsocket.h \
+  D:/a/6.8.3/mingw_64/include/QtNetwork/qhostaddress.h \
+  D:/a/6.8.3/mingw_64/include/QtNetwork/qtcpserver.h \
+  D:/a/6.8.3/mingw_64/include/QtNetwork/qtcpsocket.h \
+  D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetwork-config.h \
+  D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkexports.h \
+  D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkglobal.h \
   D:/a/6.8.3/mingw_64/include/QtWidgets/QMainWindow \
   D:/a/6.8.3/mingw_64/include/QtWidgets/qmainwindow.h \
   D:/a/6.8.3/mingw_64/include/QtWidgets/qsizepolicy.h \
@@ -166,6 +181,7 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/allocated_ptr.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/allocator.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_base.h \
+  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_futex.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_lockfree_defines.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_string.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_string.tcc \
@@ -212,6 +228,8 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/specfun.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_abs.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_function.h \
+  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_mutex.h \
+  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_thread.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_algo.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_algobase.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_bvector.h \
@@ -238,6 +256,7 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/string_view.tcc \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stringfwd.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/uniform_int_dist.h \
+  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unique_lock.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unique_ptr.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unordered_map.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/uses_allocator.h \
@@ -252,6 +271,7 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/clocale \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cmath \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/compare \
+  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/condition_variable \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstddef \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstdint \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstdio \
@@ -270,6 +290,7 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ext/string_conversions.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ext/type_traits.h \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/functional \
+  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/future \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/initializer_list \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iosfwd \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iterator \
@@ -277,6 +298,7 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/list \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/map \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/memory \
+  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/mutex \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/new \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/numeric \
   D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/optional \
@@ -359,4 +381,5 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/sys/types.h \
   D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
-  D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
+  D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
+  D:/a/duoxiancheng/server/clientthread.h

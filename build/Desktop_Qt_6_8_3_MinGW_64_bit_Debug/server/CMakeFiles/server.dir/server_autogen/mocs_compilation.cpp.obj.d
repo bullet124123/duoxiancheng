@@ -1,11 +1,12 @@
 server/CMakeFiles/server.dir/server_autogen/mocs_compilation.cpp.obj: \
  D:\a\duoxiancheng\build\Desktop_Qt_6_8_3_MinGW_64_bit_Debug\server\server_autogen\mocs_compilation.cpp \
- D:\a\duoxiancheng\build\Desktop_Qt_6_8_3_MinGW_64_bit_Debug\server\server_autogen\EWIEGA46WW/moc_mainwindow.cpp \
- D:/a/duoxiancheng/server/mainwindow.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/QMainWindow \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qmainwindow.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
- D:/a/6.8.3/mingw_64/include/QtGui/qtguiglobal.h \
+ D:\a\duoxiancheng\build\Desktop_Qt_6_8_3_MinGW_64_bit_Debug\server\server_autogen\EWIEGA46WW/moc_clientthread.cpp \
+ D:/a/duoxiancheng/server/clientthread.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/QThread \
+ D:/a/6.8.3/mingw_64/include/QtCore/qthread.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qobject.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qobjectdefs.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qnamespace.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qglobal.h \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/type_traits \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/c++config.h \
@@ -143,14 +144,6 @@ server/CMakeFiles/server.dir/server_autogen/mocs_compilation.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtCore/qtresource.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qttranslation.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qversiontagging.h \
- D:/a/6.8.3/mingw_64/include/QtGui/qtgui-config.h \
- D:/a/6.8.3/mingw_64/include/QtGui/qtguiexports.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qtwidgets-config.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qtwidgetsexports.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qwidget.h \
- D:/a/6.8.3/mingw_64/include/QtGui/qwindowdefs.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qobjectdefs.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qnamespace.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qcompare.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qcomparehelpers.h \
  D:/a/6.8.3/mingw_64/include/QtCore/q20type_traits.h \
@@ -228,8 +221,6 @@ server/CMakeFiles/server.dir/server_autogen/mocs_compilation.cpp.obj: \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/backward/auto_ptr.h \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/glue_memory_defs.h \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/execution_defs.h \
- D:/a/6.8.3/mingw_64/include/QtGui/qwindowdefs_win.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qobject.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qstring.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qchar.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qstringview.h \
@@ -328,9 +319,53 @@ server/CMakeFiles/server.dir/server_autogen/mocs_compilation.cpp.obj: \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/chrono.h \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ratio \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ctime \
- D:/a/6.8.3/mingw_64/include/QtCore/qmargins.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qdeadlinetimer.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qelapsedtimer.h \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/future \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/mutex \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_mutex.h \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unique_lock.h \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/condition_variable \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_futex.h \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_thread.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/QTcpSocket \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtcpsocket.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkglobal.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetwork-config.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkexports.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qabstractsocket.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qiodevice.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qdebug.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qtextstream.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qcontiguouscache.h \
+ D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/climits \
+ D:/a/6.8.3/mingw_64/include/QtCore/qsharedpointer.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qshareddata.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qsharedpointer_impl.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qmap.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qshareddata_impl.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qset.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qhash.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qvarlengtharray.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qhostaddress.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qvariant.h \
  D:/a/6.8.3/mingw_64/include/QtCore/q23utility.h \
  D:/a/6.8.3/mingw_64/include/QtCore/q20utility.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qtmochelpers.h \
+ D:\a\duoxiancheng\build\Desktop_Qt_6_8_3_MinGW_64_bit_Debug\server\server_autogen\EWIEGA46WW/moc_mainwindow.cpp \
+ D:/a/duoxiancheng/server/mainwindow.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QMainWindow \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qmainwindow.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qtguiglobal.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qtgui-config.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qtguiexports.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qtwidgets-config.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qtwidgetsexports.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qwidget.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qwindowdefs.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qwindowdefs_win.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qmargins.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qaction.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qkeysequence.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qicon.h \
@@ -342,7 +377,6 @@ server/CMakeFiles/server.dir/server_autogen/mocs_compilation.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtGui/qcolor.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qrgb.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qrgba64.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qshareddata.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qimage.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qpixelformat.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qtransform.h \
@@ -352,18 +386,6 @@ server/CMakeFiles/server.dir/server_autogen/mocs_compilation.cpp.obj: \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cassert \
  D:/a/6.8.3/mingw_64/include/QtCore/q20iterator.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qline.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qvariant.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qdebug.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qtextstream.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qcontiguouscache.h \
- D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/climits \
- D:/a/6.8.3/mingw_64/include/QtCore/qsharedpointer.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qsharedpointer_impl.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qmap.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qshareddata_impl.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qset.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qhash.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qvarlengtharray.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qpalette.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qbrush.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qfont.h \
@@ -374,4 +396,8 @@ server/CMakeFiles/server.dir/server_autogen/mocs_compilation.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtGui/qcursor.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qbitmap.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qtabwidget.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qtmochelpers.h
+ D:/a/6.8.3/mingw_64/include/QtNetwork/QTcpServer \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtcpserver.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/QList \
+ D:/a/6.8.3/mingw_64/include/QtCore/qlist.h \
+ D:/a/duoxiancheng/server/clientthread.h

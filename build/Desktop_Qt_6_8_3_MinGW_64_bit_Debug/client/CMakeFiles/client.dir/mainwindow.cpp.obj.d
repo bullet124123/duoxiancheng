@@ -373,6 +373,14 @@ client/CMakeFiles/client.dir/mainwindow.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtGui/qcursor.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qbitmap.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qtabwidget.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/QTcpSocket \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtcpsocket.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkglobal.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetwork-config.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qtnetworkexports.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qabstractsocket.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qiodevice.h \
+ D:/a/6.8.3/mingw_64/include/QtNetwork/qhostaddress.h \
  D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/client/client_autogen/include/ui_mainwindow.h \
  D:/a/6.8.3/mingw_64/include/QtCore/QVariant \
  D:/a/6.8.3/mingw_64/include/QtCore/qvariant.h \
@@ -389,11 +397,34 @@ client/CMakeFiles/client.dir/mainwindow.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtGui/qinputmethod.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qlocale.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qguiapplication_platform.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QHBoxLayout \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qboxlayout.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qlayout.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qlayoutitem.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qboxlayout.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qgridlayout.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QLineEdit \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qlineedit.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qframe.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qtextcursor.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qtextdocument.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qurl.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qtextformat.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qpen.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qtextoption.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QMainWindow \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QMenuBar \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qmenubar.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qmenu.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QPushButton \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qpushbutton.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractbutton.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QStatusBar \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qstatusbar.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QTextBrowser \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qtextbrowser.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qtextedit.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractscrollarea.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QVBoxLayout \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QWidget \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qwidget.h
