@@ -324,6 +324,12 @@
 	"HEADERS" : 
 	[
 		[
+			"D:/a/duoxiancheng/server/clientthread.h",
+			"MU",
+			"EWIEGA46WW/moc_clientthread.cpp",
+			null
+		],
+		[
 			"D:/a/duoxiancheng/server/mainwindow.h",
 			"MU",
 			"EWIEGA46WW/moc_mainwindow.cpp",
@@ -404,6 +410,7 @@
 	"SETTINGS_FILE" : "D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/CMakeFiles/server_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[ "D:/a/duoxiancheng/server/clientthread.cpp", "MU", null ],
 		[ "D:/a/duoxiancheng/server/main.cpp", "MU", null ],
 		[ "D:/a/duoxiancheng/server/mainwindow.cpp", "MU", null ]
 	],

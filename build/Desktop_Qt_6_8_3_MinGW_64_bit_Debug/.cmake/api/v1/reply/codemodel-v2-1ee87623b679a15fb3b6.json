@@ -23,7 +23,7 @@
 				{
 					"build" : "server",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-server-Debug-73a80798aa3e3625af74.json",
+					"jsonFile" : "directory-server-Debug-399ff661fb53e97e8414.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -127,7 +127,7 @@
 				{
 					"directoryIndex" : 1,
 					"id" : "server::@d19778d2e34a1e3ddfc0",
-					"jsonFile" : "target-server-Debug-282154773bc57a333928.json",
+					"jsonFile" : "target-server-Debug-afee8538f11e03ffdc94.json",
 					"name" : "server",
 					"projectIndex" : 1
 				},

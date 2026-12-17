@@ -1,0 +1,4 @@
+#ifndef CLIENTTHREAD_H
+#define CLIENTTHREAD_H
+
+#endif // CLIENTTHREAD_H

@@ -81,13 +81,13 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 53,
+				"line" : 54,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 1,
-				"line" : 39,
+				"line" : 40,
 				"parent" : 0
 			},
 			{
@@ -583,7 +583,8 @@
 			"sourceIndexes" : 
 			[
 				3,
-				5
+				5,
+				6
 			]
 		},
 		{
@@ -597,14 +598,14 @@
 			"name" : "",
 			"sourceIndexes" : 
 			[
-				6
+				7
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				7
+				8
 			]
 		}
 	],
@@ -638,6 +639,11 @@
 			"backtrace" : 4,
 			"path" : "server/mainwindow.ui",
 			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"path" : "server/clientthread.h",
+			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 0,

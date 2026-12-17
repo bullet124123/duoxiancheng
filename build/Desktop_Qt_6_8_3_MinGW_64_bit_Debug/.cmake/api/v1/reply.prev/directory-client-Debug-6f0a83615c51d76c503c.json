@@ -7,7 +7,7 @@
 		],
 		"files" : 
 		[
-			"server/CMakeLists.txt"
+			"client/CMakeLists.txt"
 		],
 		"nodes" : 
 		[
@@ -30,16 +30,16 @@
 			"destination" : "bin",
 			"paths" : 
 			[
-				"server/server.exe"
+				"client/client.exe"
 			],
-			"targetId" : "server::@d19778d2e34a1e3ddfc0",
-			"targetIndex" : 3,
+			"targetId" : "client::@b0c487aac068df482bf0",
+			"targetIndex" : 0,
 			"type" : "target"
 		}
 	],
 	"paths" : 
 	{
-		"build" : "server",
-		"source" : "server"
+		"build" : "client",
+		"source" : "client"
 	}
 }

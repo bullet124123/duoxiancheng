@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/server.dir/clientthread.cpp.obj"
+  "CMakeFiles/server.dir/clientthread.cpp.obj.d"
   "CMakeFiles/server.dir/main.cpp.obj"
   "CMakeFiles/server.dir/main.cpp.obj.d"
   "CMakeFiles/server.dir/mainwindow.cpp.obj"

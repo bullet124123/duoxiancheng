@@ -202,6 +202,30 @@ server_autogen/fast:
 	cd /d D:\a\duoxiancheng\build\Desktop_Qt_6_8_3_MinGW_64_bit_Debug && $(MAKE) $(MAKESILENT) -f server\CMakeFiles\server_autogen.dir\build.make server/CMakeFiles/server_autogen.dir/build
 .PHONY : server_autogen/fast
 
+clientthread.obj: clientthread.cpp.obj
+.PHONY : clientthread.obj
+
+# target to build an object file
+clientthread.cpp.obj:
+	cd /d D:\a\duoxiancheng\build\Desktop_Qt_6_8_3_MinGW_64_bit_Debug && $(MAKE) $(MAKESILENT) -f server\CMakeFiles\server.dir\build.make server/CMakeFiles/server.dir/clientthread.cpp.obj
+.PHONY : clientthread.cpp.obj
+
+clientthread.i: clientthread.cpp.i
+.PHONY : clientthread.i
+
+# target to preprocess a source file
+clientthread.cpp.i:
+	cd /d D:\a\duoxiancheng\build\Desktop_Qt_6_8_3_MinGW_64_bit_Debug && $(MAKE) $(MAKESILENT) -f server\CMakeFiles\server.dir\build.make server/CMakeFiles/server.dir/clientthread.cpp.i
+.PHONY : clientthread.cpp.i
+
+clientthread.s: clientthread.cpp.s
+.PHONY : clientthread.s
+
+# target to generate assembly for a file
+clientthread.cpp.s:
+	cd /d D:\a\duoxiancheng\build\Desktop_Qt_6_8_3_MinGW_64_bit_Debug && $(MAKE) $(MAKESILENT) -f server\CMakeFiles\server.dir\build.make server/CMakeFiles/server.dir/clientthread.cpp.s
+.PHONY : clientthread.cpp.s
+
 main.obj: main.cpp.obj
 .PHONY : main.obj
 
@@ -289,6 +313,9 @@ help:
 	@echo ... server_autogen
 	@echo ... server_autogen_timestamp_deps
 	@echo ... server
+	@echo ... clientthread.obj
+	@echo ... clientthread.i
+	@echo ... clientthread.s
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s

@@ -23,6 +23,8 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
     qt_add_executable(server
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
+        clientthread.h
+        clientthread.cpp
     )
 else()
     if(ANDROID)
