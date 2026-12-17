@@ -1,8 +1,8 @@
 #ifndef MAINWINDOW_H
 #define MAINWINDOW_H
-
 #include <QMainWindow>
 #include <QTcpSocket>
+#include <QJsonObject>
 
 QT_BEGIN_NAMESPACE
 namespace Ui { class MainWindow; }
@@ -14,16 +14,18 @@ class MainWindow : public QMainWindow
 public:
     MainWindow(QWidget *parent = nullptr);
     ~MainWindow();
-
 private slots:
-    void onConnectBtnClicked();
-    void onSendBtnClicked();
+    void onConnectServer();
+    void onSendMsg();
     void onReadyRead();
-    void onSocketError(QAbstractSocket::SocketError err);
+    void onConnected();
+    void onErrorOccurred(QAbstractSocket::SocketError err);
+    void onDisconnected();
 
 private:
+    void handleJson(const QJsonObject& obj);
     Ui::MainWindow *ui;
     QTcpSocket *m_sock;
+    QString m_nickName;
 };
-
-#endif // MAINWINDOW_H
+#endif

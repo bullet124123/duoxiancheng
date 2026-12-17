@@ -725,7 +725,6 @@ D:/a/duoxiancheng/server/mainwindow.h
  mdp:D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
  mdp:D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autogen/moc_predefs.h
- mdp:D:/a/duoxiancheng/server/clientthread.h
  mdp:D:/a/duoxiancheng/server/mainwindow.h
 D:/a/duoxiancheng/server/clientthread.cpp
 D:/a/duoxiancheng/server/mainwindow.cpp

@@ -380,9 +380,6 @@ server/CMakeFiles/server.dir/main.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtNetwork/qabstractsocket.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qiodevice.h \
  D:/a/6.8.3/mingw_64/include/QtNetwork/qhostaddress.h \
- D:/a/6.8.3/mingw_64/include/QtCore/QList \
- D:/a/6.8.3/mingw_64/include/QtCore/qlist.h \
- D:\a\duoxiancheng\server\clientthread.h \
  D:/a/6.8.3/mingw_64/include/QtCore/QThread \
  D:/a/6.8.3/mingw_64/include/QtCore/qthread.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qdeadlinetimer.h \
@@ -396,6 +393,8 @@ server/CMakeFiles/server.dir/main.cpp.obj: \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_thread.h \
  D:/a/6.8.3/mingw_64/include/QtNetwork/QTcpSocket \
  D:/a/6.8.3/mingw_64/include/QtNetwork/qtcpsocket.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/QList \
+ D:/a/6.8.3/mingw_64/include/QtCore/qlist.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QApplication \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qapplication.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qcoreapplication.h \

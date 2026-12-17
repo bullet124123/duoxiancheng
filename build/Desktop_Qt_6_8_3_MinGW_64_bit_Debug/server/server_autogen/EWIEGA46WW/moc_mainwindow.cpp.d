@@ -381,5 +381,4 @@ D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server_autoge
   D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/sys/types.h \
   D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
-  D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  D:/a/duoxiancheng/server/clientthread.h
+  D:/a/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h

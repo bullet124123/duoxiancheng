@@ -399,5 +399,4 @@ server/CMakeFiles/server.dir/server_autogen/mocs_compilation.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtNetwork/QTcpServer \
  D:/a/6.8.3/mingw_64/include/QtNetwork/qtcpserver.h \
  D:/a/6.8.3/mingw_64/include/QtCore/QList \
- D:/a/6.8.3/mingw_64/include/QtCore/qlist.h \
- D:/a/duoxiancheng/server/clientthread.h
+ D:/a/6.8.3/mingw_64/include/QtCore/qlist.h
