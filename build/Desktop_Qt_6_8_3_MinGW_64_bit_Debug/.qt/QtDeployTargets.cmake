@@ -1,0 +1,6 @@
+set(__QT_DEPLOY_TARGET_server_FILE D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/server/server.exe)
+set(__QT_DEPLOY_TARGET_server_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_server_RUNTIME_DLLS D:/a/6.8.3/mingw_64/bin/Qt6Widgets.dll;D:/a/6.8.3/mingw_64/bin/Qt6Network.dll;D:/a/6.8.3/mingw_64/bin/Qt6Gui.dll;D:/a/6.8.3/mingw_64/bin/Qt6Core.dll)
+set(__QT_DEPLOY_TARGET_client_FILE D:/a/duoxiancheng/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/client/client.exe)
+set(__QT_DEPLOY_TARGET_client_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_client_RUNTIME_DLLS D:/a/6.8.3/mingw_64/bin/Qt6Widgets.dll;D:/a/6.8.3/mingw_64/bin/Qt6Network.dll;D:/a/6.8.3/mingw_64/bin/Qt6Gui.dll;D:/a/6.8.3/mingw_64/bin/Qt6Core.dll)

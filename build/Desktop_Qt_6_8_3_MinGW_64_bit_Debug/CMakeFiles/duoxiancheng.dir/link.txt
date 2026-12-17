@@ -1,0 +1,3 @@
+D:\a\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\duoxiancheng.dir/objects.a
+D:\a\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\duoxiancheng.dir/objects.a @CMakeFiles\duoxiancheng.dir\objects1.rsp
+D:\a\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\duoxiancheng.dir/objects.a -Wl,--no-whole-archive -o duoxiancheng.exe -Wl,--out-implib,libduoxiancheng.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\duoxiancheng.dir\linkLibs.rsp
